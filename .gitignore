@@ -1,0 +1,13 @@
+# MacOS X
+.DS_Store
+
+# Kubernetes configuration file
+kubeconfig
+
+# OpenStack credentials
+*-openrc.sh
+
+# Talos configuration files
+controlplane.yaml
+talosconfig
+worker.yaml
